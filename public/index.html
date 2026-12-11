@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Address Activity Reader</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>What happened on this Solana address?</h1>
+  <p class="sub">Paste a public Solana address and read its latest activity in plain language — money in, money out, network fees, and failed transactions. No wallet connection, nothing to sign. The address you paste is used for this lookup only and is not saved.</p>
+
+  <form id="lookup">
+    <input id="address" placeholder="Paste a public Solana address" autocomplete="off" spellcheck="false">
+    <button type="submit">Read activity</button>
+    <button type="button" id="demo" class="secondary">Open demo sample</button>
+    <button type="button" id="mainnet-example" class="secondary">Try a mainnet example</button>
+  </form>
+  <p id="status" role="status"></p>
+  <div id="banner"></div>
+  <section id="timeline"></section>
+
+  <footer>
+    <p>USD amounts are <strong>current reference values</strong> converted at today's price — not the price when the transaction happened, and not a profit, loss, or tax figure. Original SOL and token amounts are always shown.</p>
+    <p>Price data: <a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">Data by CoinGecko API</a> · Chain data: read-only Solana RPC · Verify any item on Solscan.</p>
+  </footer>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
