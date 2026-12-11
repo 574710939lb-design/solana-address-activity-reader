@@ -1,0 +1,17 @@
+{
+  "description": "Paste a public Solana address and read its recent activity in plain language, with current USD reference values from CoinGecko.",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "solana-address-activity-reader",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module",
+  "version": "0.1.2",
+  "dependencies": {
+    "@solana/addresses": "8.6.0"
+  }
+}
